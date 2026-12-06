@@ -1,5 +1,7 @@
 # Simple Pitch Shift
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/simple-pitch-shift)
+
 ![OBS Studio のフィルタ画面に表示したシンプルピッチシフトの設定項目](docs/images/filter-settings.png)
 
 OBS Studio 向けのピッチシフト音声フィルターです。スライダーを操作して、話し声や歌声の高さ、声質、音量を変更できます。Signalsmith Stretch による声質保持を有効にし、元の声の特徴を保ちながらリアルタイムで処理します。
@@ -178,3 +180,11 @@ The author tested usability in OBS Studio on Windows and accepted the v1.0.0 and
 ### v0.1.0
 
 従来のピッチシフト処理と Windows 配置形式を使用する旧版です。[旧版 Release](https://github.com/AllegroMoltoV/obs-simple-pitchshift/releases/tag/v0.1.0) を保持しています。
+
+---
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://a11v.dev/logo-on-dark.svg"><img src="https://a11v.dev/logo-on-light.svg" alt="a11v lab" width="120"></picture>
+
+by [a11v lab](https://a11v.dev/simple-pitch-shift).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.
