@@ -28,6 +28,10 @@ Windows 向けに ZIP を配布します。macOS と Linux のビルドは CI �
 
 OBS Studio 32 以前を使用する場合は、従来の配置形式の [v0.1.0](https://github.com/AllegroMoltoV/obs-simple-pitchshift/releases/tag/v0.1.0) を参照してください。旧 OBS の全バージョンでの動作を保証する案内ではありません。
 
+## 配布ファイルの確認
+
+展開前に、ダウンロードしたファイルのSHA-256を計算します。WindowsのPowerShellでは、`Get-FileHash -Algorithm SHA256 -LiteralPath "ファイルのパス"`の引数に実際のパスを指定します。GitHub Releasesで同じバージョン、同じファイル名の`sha256:`に続く値と照合し、一致したファイルだけを使ってください。
+
 ## インストールと更新
 
 ### 通常版の OBS Studio

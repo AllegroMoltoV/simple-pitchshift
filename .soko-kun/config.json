@@ -1,1 +1,9 @@
-{"name": "シンプルピッチシフト / Simple Pitch Shift", "os": ["windows"]}
+{
+  "name": "シンプルピッチシフト / Simple Pitch Shift",
+  "os": [
+    "windows"
+  ],
+  "paidFeatures": false,
+  "paidServices": [],
+  "restrictedAssets": false
+}
